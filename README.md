@@ -4,8 +4,17 @@ A local dashboard that shows how you actually use AI coding agents.
 
 See your Claude Code and Codex usage by model, project and day, with token counts taken straight from the logs those tools already write to your machine.
 
-> **No dependencies. No build step. No cloud.**
-> Run `npm run serve` and open the dashboard.
+No dependencies. No build step. No cloud required. Run `npm run serve` and open the dashboard.
+
+## ⭐ Also Available as an Agent Skill
+
+JH AI Observatory is also available as an [Agent Skill on Agensi.io](https://www.agensi.io/skills/jh-ai-observatory).
+
+Simply ask your AI coding agent:
+
+> Show me my AI coding usage.
+
+The skill helps your agent install and launch the dashboard locally.
 
 ## 📸 Screenshots
 
