@@ -6,7 +6,7 @@ See your Claude Code and Codex usage by model, project and day, with token count
 
 No dependencies. No build step. No cloud required. Run `npm run serve` and open the dashboard.
 
-## 🤖 Also Available as an Agent Skill
+## ⭐ Also Available as an Agent Skill
 
 JH AI Observatory is also available as an [Agent Skill on Agensi.io](https://www.agensi.io/skills/jh-ai-observatory).
 
